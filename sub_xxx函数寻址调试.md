@@ -1,5 +1,3 @@
-# 无符号函数 sub_xxxx 调试
-
 ## 准备工作
 
 * 使用 `class-dump` 导出头文件，查找 `[BrandProfileReporter report13307WithOpType:subOpType:]` 方法地址
