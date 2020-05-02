@@ -128,3 +128,4 @@ git shortlog -sn --no-merges
 
 * [常用 Git 命令清单](http://www.ruanyifeng.com/blog/2015/12/git-cheat-sheet.html)
 * [Learn git in Y minutes](https://learnxinyminutes.com/docs/git/)
+* [廖雪峰 git 教程](https://www.liaoxuefeng.com/wiki/896043488029600)
