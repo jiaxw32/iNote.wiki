@@ -14,7 +14,7 @@
 
 ### 技术调研
 
-* [iOS 游戏调研](https://github.com/jiaxw32/iNote/wiki/iOS%E6%B8%B8%E6%88%8F%E5%8A%9F%E8%83%BD%E8%B0%83%E7%A0%94))
+* [iOS 游戏调研](https://github.com/jiaxw32/iNote/wiki/iOS%E6%B8%B8%E6%88%8F%E5%8A%9F%E8%83%BD%E8%B0%83%E7%A0%94)
 
 ### git
 
