@@ -1,5 +1,3 @@
-# daemon 守护进程
-
 ## 示例代码
 
 * [iOS-daemon](https://github.com/uroboro/iOS-daemon/tree/master)
