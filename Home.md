@@ -1,5 +1,9 @@
 ## 目录
 
+### objc
+
+* [类与对象](https://github.com/jiaxw32/iNote/wiki/%E7%B1%BB%E4%B8%8E%E5%AF%B9%E8%B1%A1)
+
 ### hook
 
 * [Cydia Substrate MSHook 使用](https://github.com/jiaxw32/iNote/wiki/Cydia-Substrate-MSHook-%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8)
@@ -10,7 +14,7 @@
 
 ### 技术调研
 
-* [iOS 游戏调研](https://github.com/jiaxw32/iNote/wiki/iOS%E6%B8%B8%E6%88%8F%E5%8A%9F%E8%83%BD%E8%B0%83%E7%A0%94))
+* [iOS 游戏调研](https://github.com/jiaxw32/iNote/wiki/iOS%E6%B8%B8%E6%88%8F%E5%8A%9F%E8%83%BD%E8%B0%83%E7%A0%94)
 
 ### git
 
