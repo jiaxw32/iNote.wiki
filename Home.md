@@ -25,6 +25,7 @@
 * [编译速度优化资料整理](https://github.com/jiaxw32/iNote/wiki/%E7%BC%96%E8%AF%91%E9%80%9F%E5%BA%A6%E4%BC%98%E5%8C%96%E8%B5%84%E6%96%99%E6%95%B4%E7%90%86)
 * [App 瘦身](https://github.com/jiaxw32/iNote/wiki/App-%E7%98%A6%E8%BA%AB%E8%B5%84%E6%96%99)
 * [App 启动优化](https://github.com/jiaxw32/iNote/wiki/App%E5%90%AF%E5%8A%A8%E4%BC%98%E5%8C%96)
+* [内存优化](https://github.com/jiaxw32/iNote/wiki/%E5%86%85%E5%AD%98%E4%BC%98%E5%8C%96%E8%B5%84%E6%96%99%E6%95%B4%E7%90%86)
 
 ### iOS 逆向与加固
 
@@ -33,6 +34,6 @@
 
 ## 算法与数据结构
 
-* [排序算法](https://github.com/jiaxw32/iNote/wiki/%E6%8E%92%E5%BA%8F)
+* [排序算法](https://github.com/jiaxw32/iNote/wiki/%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95)
 
 ## 其他
