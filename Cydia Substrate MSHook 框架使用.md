@@ -54,3 +54,4 @@ static __attribute__((constructor)) void cy_sub(){
 * [Cydia Substrate 介绍](https://iphonedevwiki.net/index.php/Cydia_Substrate)
 * [Cyida 官方文档](http://www.cydiasubstrate.com/id/264d6581-a762-4343-9605-729ef12ff0af/)
 * [Cydia MSHookMessageEx](http://www.cydiasubstrate.com/api/c/MSHookMessageEx/)
+* [逆向角度分析 CydiaSubstrate Hook 原理](https://bbs.pediy.com/thread-185014.htm)
