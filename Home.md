@@ -1,6 +1,7 @@
 ## objc
 
 * [类与对象](https://github.com/jiaxw32/iNote/wiki/%E7%B1%BB%E4%B8%8E%E5%AF%B9%E8%B1%A1)
+* [KVO 原理](https://github.com/jiaxw32/iNote/wiki/KVO-%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 
 ## hook
 

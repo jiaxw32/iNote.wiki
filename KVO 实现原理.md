@@ -1,6 +1,4 @@
-## KVO 实现原理
-
-### 添加观察者前
+## 添加观察者前
 
 * 实例化一个 `Person` 对象，在添加观察者前，打印变量
 
@@ -28,7 +26,7 @@
     - (void)setAge:(long long)arg0  0x10e8aedf0
     ```
 
-### 添加观察者后
+## 添加观察者后
 
 * 打印实例变量，添加观察者后 `isa` 指针指向了新了对象 `NSKVONotifying_Person`
 
@@ -76,7 +74,7 @@
     (IMP) $81 = 0x00007fff258da272 (Foundation`NSKVOIsAutonotifying)
     ```
 
-### 属性值改变时，调用堆栈
+## 属性值改变时，调用堆栈
 
 ```objectivec
   * frame #0: 0x000000010e8ae9c2 KVOExplorer`-[ViewController observeValueForKeyPath:ofObject:change:context:](self=0x00007f913a409d70, _cmd="observeValueForKeyPath:ofObject:change:context:", keyPath=@"name", object=0x000060000377da20, change=0x000060000227f980, context=0x0000000000000000) at ViewController.m:90:18
