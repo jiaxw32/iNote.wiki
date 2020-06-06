@@ -1,3 +1,7 @@
+## 测试 Demo
+
+[KVOExplorer](https://github.com/jiaxw32/iNote/tree/master/KVOExplorer)
+
 ## 添加观察者前
 
 * 实例化一个 `Person` 对象，在添加观察者前，打印变量
@@ -77,6 +81,12 @@
 
 ## 属性值改变时，调用堆栈
 
+赋值:
+
+```objectivec
+[personAB setName:@"John"];
+```
+
 ```objectivec
   * frame #0: 0x000000010e8ae9c2 KVOExplorer`-[ViewController observeValueForKeyPath:ofObject:change:context:](self=0x00007f913a409d70, _cmd="observeValueForKeyPath:ofObject:change:context:", keyPath=@"name", object=0x000060000377da20, change=0x000060000227f980, context=0x0000000000000000) at ViewController.m:90:18
     frame #1: 0x00007fff258de357 Foundation`NSKeyValueNotifyObserver + 329
@@ -115,6 +125,14 @@
     - (long long)age 0x10e8aedd0
     - (void)setAge:(long long)arg0  0x10e8aedf0
     ```
+
+## NSKVONotifying_\<xxx\>
+
+当定义一个 `NSKVONotifying_Person` 类时，系统无法动态创建 `NSKVONotifying_Persson` 类，导致 KVO 失效，错误如下：
+
+```txt
+ [general] KVO failed to allocate class pair for name NSKVONotifying_Person, automatic key-value observing will not work for this class
+```
 
 ## 参考资料
 
