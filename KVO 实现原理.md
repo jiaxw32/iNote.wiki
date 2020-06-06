@@ -15,6 +15,7 @@
 * 查看方法列表
 
     ```objectivec
+    (lldb) pmethods personA -a
     Class Methods:
     No methods were found
 
@@ -114,3 +115,9 @@
     - (long long)age 0x10e8aedd0
     - (void)setAge:(long long)arg0  0x10e8aedf0
     ```
+
+## 参考资料
+
+* [详解键值观察（KVO）及其实现机理](https://blog.csdn.net/kesalin/article/details/8194240)
+* [mikeash.com: Friday Q&A 2009-01-23](https://www.mikeash.com/pyblog/friday-qa-2009-01-23.html)
+* [Introduction to Key-Value Observing Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/KeyValueObserving/KeyValueObserving.html)
