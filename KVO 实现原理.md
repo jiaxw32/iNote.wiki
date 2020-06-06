@@ -1,3 +1,7 @@
+## 测试 Demo
+
+[KVOExplorer](https://github.com/jiaxw32/iNote/tree/master/KVOExplorer)
+
 ## 添加观察者前
 
 * 实例化一个 `Person` 对象，在添加观察者前，打印变量
@@ -15,6 +19,7 @@
 * 查看方法列表
 
     ```objectivec
+    (lldb) pmethods personA -a
     Class Methods:
     No methods were found
 
@@ -74,23 +79,54 @@
     (IMP) $81 = 0x00007fff258da272 (Foundation`NSKVOIsAutonotifying)
     ```
 
-## 属性值改变时，调用堆栈
+## 为变量赋值
 
-赋值:
+* 直接访问属性赋值，会触发 KVO
 
-```objectivec
-[personAB setName:@"John"];
-```
+    ```objectivec
+    personAB.name = @"John";
+    ```
 
-```objectivec
-  * frame #0: 0x000000010e8ae9c2 KVOExplorer`-[ViewController observeValueForKeyPath:ofObject:change:context:](self=0x00007f913a409d70, _cmd="observeValueForKeyPath:ofObject:change:context:", keyPath=@"name", object=0x000060000377da20, change=0x000060000227f980, context=0x0000000000000000) at ViewController.m:90:18
-    frame #1: 0x00007fff258de357 Foundation`NSKeyValueNotifyObserver + 329
-    frame #2: 0x00007fff258e18f3 Foundation`NSKeyValueDidChange + 502
-    frame #3: 0x00007fff258e11f5 Foundation`-[NSObject(NSKeyValueObservingPrivate) _changeValueForKeys:count:maybeOldValuesDict:maybeNewValuesDict:usingBlock:] + 741
-    frame #4: 0x00007fff258e1af2 Foundation`-[NSObject(NSKeyValueObservingPrivate) _changeValueForKey:key:key:usingBlock:] + 68
-    frame #5: 0x00007fff258dbb98 Foundation`_NSSetObjectValueAndNotify + 269
-    frame #6: 0x000000010e8ae693 KVOExplorer`-[ViewController viewDidLoad](self=0x00007f913a409d70, _cmd="viewDidLoad") at ViewController.m:79:5
-```
+* 使用 KVC 为属性赋值，也会触发 KVO
+
+    ```objectivec
+    [personAB setValue:@"Jack" forKey:@"name"];
+    ```
+
+* 直接访问私有变量赋值，不会触发 KVO
+
+    ```objectivec
+    //Person.h
+    @interface Person : NSObject{
+        NSString *_nickname;
+    }
+
+    //Person.m
+    - (void)setNickName:(NSString *)nickname{
+        _nickname = nickname;
+    }
+
+    //ViewController.m
+    [personAB setNickName:@"Air Jonh"];
+    ```
+
+* 使用 KVC 为私有变量赋值，会触发 KVO
+
+    ```objectivec
+    [personAB setValue:@"Big Boss" forKey:@"_nickname"];
+    ```
+
+* 调用堆栈
+
+    ```objectivec
+    * frame #0: 0x000000010e8ae9c2 KVOExplorer`-[ViewController observeValueForKeyPath:ofObject:change:context:](self=0x00007f913a409d70, _cmd="observeValueForKeyPath:ofObject:change:context:", keyPath=@"name", object=0x000060000377da20, change=0x000060000227f980, context=0x0000000000000000) at ViewController.m:90:18
+        frame #1: 0x00007fff258de357 Foundation`NSKeyValueNotifyObserver + 329
+        frame #2: 0x00007fff258e18f3 Foundation`NSKeyValueDidChange + 502
+        frame #3: 0x00007fff258e11f5 Foundation`-[NSObject(NSKeyValueObservingPrivate) _changeValueForKeys:count:maybeOldValuesDict:maybeNewValuesDict:usingBlock:] + 741
+        frame #4: 0x00007fff258e1af2 Foundation`-[NSObject(NSKeyValueObservingPrivate) _changeValueForKey:key:key:usingBlock:] + 68
+        frame #5: 0x00007fff258dbb98 Foundation`_NSSetObjectValueAndNotify + 269
+        frame #6: 0x000000010e8ae693 KVOExplorer`-[ViewController viewDidLoad](self=0x00007f913a409d70, _cmd="viewDidLoad") at ViewController.m:79:5
+    ```
 
 ## 移除观察者后
 
@@ -123,8 +159,15 @@
 
 ## NSKVONotifying_\<xxx\>
 
-当定义一个 `NSKVONotifying_<xxx>` 时，会导致 KVO 失效
+当定义一个 `NSKVONotifying_Person` 类时，系统无法动态创建 `NSKVONotifying_Persson` 类，导致 KVO 失效，错误如下：
 
 ```txt
-
+ [general] KVO failed to allocate class pair for name NSKVONotifying_Person, automatic key-value observing will not work for this class
 ```
+
+## 参考资料
+
+* [详解键值观察（KVO）及其实现机理](https://blog.csdn.net/kesalin/article/details/8194240)
+* [mikeash.com: Friday Q&A 2009-01-23](https://www.mikeash.com/pyblog/friday-qa-2009-01-23.html)
+* [Introduction to Key-Value Observing Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/KeyValueObserving/KeyValueObserving.html)
+* [Do I have to removeObserver in KVO manually](https://stackoverflow.com/questions/19514450/do-i-have-to-removeobserver-in-kvo-manually)
