@@ -15,9 +15,15 @@
 
 * [iOS 游戏调研](https://github.com/jiaxw32/iNote/wiki/iOS%E6%B8%B8%E6%88%8F%E5%8A%9F%E8%83%BD%E8%B0%83%E7%A0%94)
 
-## git
+## 实用工具
+
+### git
 
 * [常用 git 命令清单](https://github.com/jiaxw32/iNote/wiki/git%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E6%B8%85%E5%8D%95)
+
+### Assetsc.car
+
+* [Assets.car 图片提取](https://github.com/jiaxw32/iNote/wiki/Assets.car-%E5%9B%BE%E7%89%87%E6%8F%90%E5%8F%96)
 
 ## 资料整理
 
