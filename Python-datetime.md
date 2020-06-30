@@ -1,17 +1,17 @@
 ## 获取当前时间
 
 ```python
-# current date
 from datetime import datetime
-objnow = datetime.now()
-print(f"objnow value: {objnow}, objvalue type: {type(objnow)}")
+
+# current date
+now = datetime.now()
+print(f"object value: {now}, class type: {type(now)}")
 
 # current timestamp
-timestamp = datetime.timestamp(objnow)
+timestamp = datetime.timestamp(now)
 print(timestamp)
 
 # year、month、day、hour、minute、second
-now = datetime.now()
 year = now.year
 month = now.month
 day = now.day
@@ -50,6 +50,7 @@ print("timestamp =", timestamp)
 
 ```python
 from datetime import datetime
+
 now = datetime.now()
 text = now.strftime('%Y-%m-%d %H:%M:%S')
 print(text)
@@ -59,6 +60,7 @@ print(text)
 
 ```python
 from datetime import datetime
+
 text = '2020-06-30'
 date = datetime.strptime(text, '%Y-%m-%d')
 print(date)
