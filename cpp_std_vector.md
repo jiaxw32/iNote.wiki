@@ -1,6 +1,6 @@
 ## vector 类
 
-<img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/cpp_std/vector.JPG" width="50%" height="50%" />
+<img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/cpp_std/vector.JPG" width="100%" height="100%" />
 
 C++标准库 vector 类是序列容器的类模板。 **矢量以线性方式存储给定类型的元素，并允许快速随机访问任何元素**。 当随机访问性能处于高级版时，矢量是序列的首选容器。
 
