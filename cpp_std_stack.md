@@ -1,6 +1,6 @@
-# Stack
-
 ## stack 类
+
+<img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/cpp_std/stack.JPG" width="100%" height="100%" />
 
 语法
 
@@ -247,3 +247,4 @@ int main( )
 ## 参考资料
 
 * [Microsoft C++ 标准库](https://docs.microsoft.com/zh-cn/cpp/standard-library/stack-class?view=vs-2019#stack)
+* 《侯捷 C++ 标准库体系结构与内核分析》
