@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/cpp_std/stack.JPG" width="100%" height="100%" />
 
-语法
+模版定义
 
 ```c++
 template <class Type, class Container= deque <Type>>
