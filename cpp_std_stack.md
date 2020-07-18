@@ -28,8 +28,6 @@ explicit stack(const container_type& right);
 示例：
 
 ```c++
-// stack_stack.cpp
-// compile with: /EHsc
 #include <stack>
 #include <vector>
 #include <list>
