@@ -7,6 +7,7 @@
 
 * [vector](https://github.com/jiaxw32/iNote/wiki/cpp_std_vector)
 * [stack](https://github.com/jiaxw32/iNote/wiki/cpp_std_stack)
+* [queue](https://github.com/jiaxw32/iNote/wiki/cpp_std_queue)
 
 ## hook
 
