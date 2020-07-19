@@ -1,5 +1,3 @@
-# 队列
-
 ## queue
 
 <img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/cpp_std/queue.JPG" width="100%" height="100%" />
@@ -12,7 +10,7 @@ class queue
 ```
 
 * Type: 要存储在队列中的元素数据类型
-* 用来实现队列的基础容器的类型。
+* Container: 用来实现队列的基础容器的类型。
 * Queue 对象的第一个模板参数中的类 Type 规定的元素与 value_type 同义，并且必须与第二个模板参数 Container 规定的基础容器类中的元素类型相匹配。
 * 适用于队列的适当基础容器类包括 deque 和 list，或支持 front、back、push_back和 pop_front操作的任何其他序列容器。
 
