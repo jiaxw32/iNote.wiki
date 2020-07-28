@@ -1,4 +1,4 @@
-load 与 initialize 方法实现要尽量精简，在里面设置一些状态，使本类能够正常运行即可，不要执行耗时太久或需要加锁的任务，也不要依赖其他类。
+load 与 initialize 方法实现要尽量精简，在里面设置一些状态，使本类能够正常运行即可，不要执行耗时太久或需要加锁的任务，不要依赖其他类。
 
 ## load 方法
 
@@ -38,3 +38,7 @@ load 与 initialize 方法实现要尽量精简，在里面设置一些状态，
   @implementation EOCSubClass
   @end
   ```
+
+## 参考资料
+
+* [Effetive Objetive-C 2.0]()
