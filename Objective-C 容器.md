@@ -1,5 +1,3 @@
-# iOS 容器
-
 ![image](https://raw.githubusercontent.com/jiaxw32/iNote/master/images/objc/collections_intro.png)
 
 ## NSSet VS NSArray
