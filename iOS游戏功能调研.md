@@ -151,3 +151,11 @@ App 名称 | 游戏 | 实现技术
 微信 | 欢乐斗地主、腾讯桌球、欢乐麻将 | WAOpenGLView/EJJavaScriptView/EAGLView
 
 目前业界主流 App 中的小游戏主要使用 H5 实现，微信里边一些免下载的游戏没有使用 WKWebView，而是使用 `OpenGL`、`EJJavaScriptView` 实现，具体技术需要进一步研究。
+
+## 参考资料
+
+* [主流游戏引擎分析](https://www.jianshu.com/p/46ebfebc3451)
+* [手机游戏开发用什么引擎？](https://zhuanlan.zhihu.com/p/88478232)
+* [What are the best 2D game engines for iOS?](https://www.slant.co/topics/3822/~best-2d-game-engines-for-ios)
+* [The Best 15 Mobile Game Engines Development Platforms & Tools in 2020](https://thetool.io/2018/mobile-game-development-platforms)
+* [cocos2dx 入门](https://xiaozhuanlan.com/topic/9165820374)

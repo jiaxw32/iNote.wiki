@@ -113,6 +113,23 @@ git reset --hard <commit>
 3. 远程推送：git push -f
 ```
 
+## github 同步 fork 分支
+
+```shell
+# 1. Check out the branch you wish to merge to. Usually, you will merge into the default branch.
+$ git checkout master
+
+# 2. Pull the desired branch from the upstream repository. This method will retain the commit history without modification.
+$ git pull https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git BRANCH_NAME
+
+# 3. If there are conflicts, resolve them.
+
+# 4. Commit the merge.
+
+# 5. Push the merge to your GitHub repository.
+$ git push origin master
+```
+
 ## 其他
 
 * 统计仓库作者提交纪录
