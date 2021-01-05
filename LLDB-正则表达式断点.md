@@ -13,7 +13,9 @@ breakpoint set -r '\[UIImagePickerController .*\]$'
 3. `*` 匹配>=0个重复的在`*`号之前的字符
 4. `$` 匹配字符串结束
 
-  <img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/lldb/lldb-regex.png" width="50%" height="50%" />
+使用 `br list` 查看断点，效果如下图：
+
+<img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/lldb/lldb-regex.png" width="100%" height="100%" />
 
 如果要包括父类方法，可以使用条件语句，如下：
 
