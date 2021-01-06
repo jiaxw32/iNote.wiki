@@ -1,10 +1,12 @@
 ## 设置正则表达式断点
 
-匹配 `UIImagePickerController` 的所有方法，包括类方法与实例方法，但不括父类方法
+匹配 `UIImagePickerController` 的所有方法
 
 ```lldb
 breakpoint set -r '\[UIImagePickerController .*\]$'
 ```
+
+上述断点包括类方法与实例方法，但不括父类方法
 
 正则表达式说明：
 
@@ -17,10 +19,29 @@ breakpoint set -r '\[UIImagePickerController .*\]$'
 
 <img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/lldb/lldb-regex.png" width="100%" height="100%" />
 
+## 匹配父类方法
+
 如果要包括父类方法，可以使用条件语句，如下：
 
 ```lldb
 br s -r '\[UIViewController .*\]$' -c '(BOOL)[(id)$arg1 isKindOfClass:[CustomVC class]]’
+```
+
+## 统计所有 +load 方法
+
+```lldb
+br s -r "\+\[.+ load\]$"
+```
+
+1. `.`匹配任意单个字符，但不匹配换行符
+2. `+`号匹配+号之前的字符出现 >=1 次
+
+`br list` 查看结果如下所示：
+
+```txt
+(lldb) br list
+Current breakpoints:
+14: regex = '\+\[.+ load\]$', locations = 515, resolved = 515, hit count = 0
 ```
 
 ## 参考资料
