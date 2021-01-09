@@ -2,6 +2,7 @@
 
 * [类与对象](https://git.io/JLb12)
 * [KVO 原理](https://git.io/JLb1a)
+* [ObjC环境变量](https://git.io/JLhc1)
 
 ## c++ 标准库
 
