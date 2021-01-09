@@ -50,7 +50,7 @@ OBJC_DISABLE_INITIALIZE_FORK_SAFETY | disable safety checks for +initialize afte
 
 `Edit Scheme` -> `Run` -> `Arguments`
 
-<img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/objc/objc-environment-variables.png" width="50%" height="50%" />
+<img src="https://raw.githubusercontent.com/jiaxw32/iNote/master/images/objc/objc-environment-variables.png" width="100%" height="100%" />
 
 ## 参考资料
 
