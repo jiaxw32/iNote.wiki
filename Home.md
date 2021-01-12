@@ -51,6 +51,7 @@
 
 * [iOS 逆向与加固资源整理](https://github.com/jiaxw32/iNote/wiki/iOS-Reverse-Resources)
 * [daemon 守护进程](https://github.com/jiaxw32/iNote/wiki/daemon)
+* [Swift逆向资料整理](https://git.io/JtvkZ)
 
 ## 算法与数据结构
 
