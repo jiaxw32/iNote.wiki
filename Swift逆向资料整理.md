@@ -8,14 +8,16 @@
 
 ## frida for Swift
 
-* [初探Swift Runtime: 使用Frida实现对Alamofire的抓包工具](https://iosre.com/t/swift-runtime-frida-alamofire/17602)
-* [初探Swift Runtime：使用Frida实现针对Alamofire的抓包工具](https://bbs.pediy.com/thread-260732.htm)
+* [初探Swift Runtime: 使用Frida实现对Alamofire的抓包工具——iosre](https://iosre.com/t/swift-runtime-frida-alamofire/17602)
+* [初探Swift Runtime：使用Frida实现针对Alamofire的抓包工具——看雪论坛](https://bbs.pediy.com/thread-260732.htm)
 * [how to get Swift.String value when hooking swift function](https://github.com/frida/frida/issues/1089)
 
 ## 逆向工具
 
 * [FridaSwiftDump](https://github.com/neil-wu/FridaSwiftDump/)
+* [SwiftDump](https://github.com/neil-wu/SwiftDump)
 
 ## 其他
 
 * [Swift 函数调用逆向分析](https://xie.infoq.cn/article/2e4ceb05ace1fbc24a8b4dd41)
+* [Debugging & Instrumenting Swift Applications on iOS 13](https://nik.re/posts/2020-05-15/debugging_and_instrumenting_swift_apps_ios_13)
