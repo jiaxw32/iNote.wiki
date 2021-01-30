@@ -3,6 +3,7 @@
 ### ObjC
 
 1. 谈谈你对 KVO 的理解？<sup>[3]<sup>
+2. runloop内部实现逻辑？<sup>[8]<sup>
 
 ### 内存管理
 
@@ -18,6 +19,8 @@
 3. 使用 nonatomic 一定是线程安全的吗？<sup>[2]<sup>
 4. GCD 里面有哪几种 Queue? 背后的线程模型是什么样的?<sup>[2]<sup>
 5. Core Data 或者 sqlite 的读写是分线程的吗? 死锁如何解决?<sup>[2]<sup>
+6. 你理解的多线程？<sup>[8]<sup>
+7. GCD执行原理？<sup>[9]<sup>
 
 ### Runtime 运行时
 
@@ -26,6 +29,7 @@
 3. 为什么其他语言里叫函数调用, Objective-C 中是给对象发送消息 (谈下对 runtime 的理解)<sup>[2]<sup>
 4. 什么是 Method Swizzling?<sup>[2]<sup>
 5. 谈谈你对 Runtime 消息转发机制的理解<sup>[3]<sup>
+6. runtime如何通过selector找到对应的IMP地址？<sup>[8]<sup>
 
 ### Foundation 与 UIKit 框架
 
@@ -47,10 +51,22 @@
 
 1. main()之前的过程有哪些？<sup>[3]<sup>
 
+### App 安全加固
+
+1. 怎么防止别人动态在你程序生成代码？<sup>[8]<sup>
+
+### App 性能优化
+
+1. 优化你是从哪几方面着手？<sup>[8]<sup>
+
 ### 其他
 
 1. NSString如何计算字符的个数？<sup>[1]<sup>
 2. 介绍下iOS设备获取唯一设备号的历史变迁。<sup>[1]<sup>
+
+## 计算机基础
+
+1. 介绍下内存的几大区域？<sup>[8]<sup>
 
 ## 网络
 
@@ -60,6 +76,9 @@
 2. HTTP2.0针对同一个域名的多个请求，会建立多少个tcp连接？<sup>[1]<sup>
 3. 聊下HTTP post的body体使用form-urlencoded和multipart/form-data的区别。<sup>[1]<sup>
 4. http 的 POST 和 GET 有什么区别?<sup>[2]<sup>
+5. 在浏览器输入“google.com”后都发生了什么？<sup>[7]<sup>
+6. HTTP和HTTPS的区别?
+7. [前端经典面试题: 从输入URL到页面加载发生了什么？](https://segmentfault.com/a/1190000006879700)
 
 ### TCP 与 UDP
 
@@ -76,12 +95,14 @@
 ## 开源库设计与原理
 
 1. SDWebImage 里面给 UIImageView 加载图片的逻辑是什么样的?<sup>[2]<sup>
+2. YYAsyncLayer如何异步绘制？<sup>[8]<sup>
 
 ## 设计模式、编程思想、架构
 
 1. 函数式编程当中的 first-class function是什么意思呢？<sup>[1]<sup>
 2. 如何设计一个简单的图片内存缓存器?<sup>[2]<sup>
 3. 假如 `Controller` 太臃肿，如何优化？<sup>[3]<sup>
+4. 你是如何组件化解耦的？<sup>[8]<sup>
 
 ## 数据结构与算法
 
@@ -92,3 +113,9 @@
 1. [一份"有点难"的iOS面试题](https://zhuanlan.zhihu.com/p/22834934)
 2. [关于一些 iOS 面试问题的解答](https://draveness.me/guan-yu-xie-ios-wen-ti-de-jie-da/)
 3. [2018-iOS面试题](https://www.jianshu.com/p/7ba3d0eb4908)
+4. [阿里、字节：一套高效的iOS面试题](https://juejin.cn/post/6844904064937902094)
+5. [阿里、字节 一套高效的iOS面试题解答](https://github.com/colourful987/bytedance-alibaba-interview)
+6. [iOS Interviews DevNotes](https://github.com/DevDragonLi/iOSInterviewsAndDevNotes)
+7. [面试题：在浏览器输入“google.com”后都发生了什么？](https://weibo.com/ttarticle/p/show?id=2309404344379484577227)
+8. [iOS面试题：阿里-P6一面-参考思路](https://www.jianshu.com/p/de1418dc031a)
+9. [《招聘一个靠谱的 iOS》—参考答案](https://github.com/ChenYilong/iOSInterviewQuestions)
