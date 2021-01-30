@@ -1,10 +1,6 @@
 ## iOS
 
-## 基础理论
-
-* [IDFV 简介](https://git.io/Jt4qi)
-
-### objc
+### ObjC
 
 * [类与对象](https://git.io/JLb12)
 * [KVO 原理](https://git.io/JLb1a)
@@ -16,7 +12,7 @@
 
 * [iOS 逆向与加固资源整理](https://github.com/jiaxw32/iNote/wiki/iOS-Reverse-Resources)
 * [daemon 守护进程](https://github.com/jiaxw32/iNote/wiki/daemon)
-* [Swift逆向资料整理](https://git.io/JtvkZ)
+* [Swift 逆向资料整理](https://git.io/JtvkZ)
 * [MonkeyDev 常见错误及解决方案](https://github.com/jiaxw32/iNote/wiki/MonkeyDev)
 * [Cydia Substrate MSHook 使用](https://git.io/JLb14)
 * [frida 远程连接](https://github.com/jiaxw32/iNote/wiki/frida-server)
@@ -27,6 +23,10 @@
 * [App 瘦身](https://git.io/JLb1i)
 * [App 启动优化](https://git.io/JLb1P)
 * [内存优化](https://git.io/JLb11)
+
+## 其他
+
+* [IDFV 简介](https://git.io/Jt4qi)
 
 ## 汇编
 
