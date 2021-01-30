@@ -4,6 +4,13 @@
 
 1. 谈谈你对 KVO 的理解？<sup>[3]<sup>
 2. runloop内部实现逻辑？<sup>[8]<sup>
+3. 请说明并比较以下关键词：__weak，__block<sup>[10]<sup>
+4. 请说明并比较以下关键词：atomatic, nonatomic<sup>[10]<sup>
+5. 以scheduledTimerWithTimeInterval的方式触发的timer，在滑动页面上的列表时，timer会暂停，为什么？该如何解决？<sup>[10]<sup>
+
+### Swift
+
+1. 类（class）和结构体（struct）有什么区别？<sup>[10]<sup>
 
 ### 内存管理
 
@@ -11,6 +18,8 @@
 2. 什么是 ARC? (ARC 是为了解决什么问题而诞生的?)<sup>[2]<sup>
 3. 关键字 assign 与 weak, \__block 与 \__weak 的区别<sup>[2]<sup>
 4. `weak` 实现原理<sup>[3]<sup>
+5. 请说明并比较以下关键词：strong, weak, assign, copy<sup>[10]<sup>
+6. 什么情况下会出现循环引用？举例说明 <sup>[10]<sup>
 
 ### 多线程与锁
 
@@ -75,8 +84,8 @@
 1. 如何用HTTP实现长连接？<sup>[1]<sup>
 2. HTTP2.0针对同一个域名的多个请求，会建立多少个tcp连接？<sup>[1]<sup>
 3. 聊下HTTP post的body体使用form-urlencoded和multipart/form-data的区别。<sup>[1]<sup>
-4. http 的 POST 和 GET 有什么区别?<sup>[2]<sup>
-5. 在浏览器输入“google.com”后都发生了什么？<sup>[7]<sup>
+4. [POST 和 GET 请求有什么区别?](https://www.zhihu.com/question/31640769?rf=37401322)
+5. [在浏览器输入“google.com”后都发生了什么？](https://weibo.com/ttarticle/p/show?id=2309404344379484577227)
 6. HTTP和HTTPS的区别?
 7. [前端经典面试题: 从输入URL到页面加载发生了什么？](https://segmentfault.com/a/1190000006879700)
 
@@ -119,3 +128,4 @@
 7. [面试题：在浏览器输入“google.com”后都发生了什么？](https://weibo.com/ttarticle/p/show?id=2309404344379484577227)
 8. [iOS面试题：阿里-P6一面-参考思路](https://www.jianshu.com/p/de1418dc031a)
 9. [《招聘一个靠谱的 iOS》—参考答案](https://github.com/ChenYilong/iOSInterviewQuestions)
+10. [工程师必看的 20 道 iOS 面试题](https://xiaozhuanlan.com/topic/3908156472)
