@@ -56,7 +56,7 @@
 
 * [iOS 游戏调研](https://git.io/JLb1R)
 
-## MacOS
+## macOS
 
 * [Mac 装机软件](https://git.io/Jt4qX)
 
