@@ -1,25 +1,15 @@
-# iOS 面试是整理
-
-## 网络
-
-### HTTP
-
-1. 如何用HTTP实现长连接？<sup>[1]<sup>
-2. HTTP2.0针对同一个域名的多个请求，会建立多少个tcp连接？<sup>[1]<sup>
-3. 聊下HTTP post的body体使用form-urlencoded和multipart/form-data的区别。<sup>[1]<sup>
-4. http 的 POST 和 GET 有什么区别?<sup>[2]<sup>
-
-### TCP 与 UDP
-
-1. 解释下tcp的慢启动特性。
-
 ## iOS
+
+### ObjC
+
+1. 谈谈你对 KVO 的理解？<sup>[3]<sup>
 
 ### 内存管理
 
 1. 让你设计一种机制检测UIViewController的内存泄漏，你会怎么做？<sup>[1]<sup>
 2. 什么是 ARC? (ARC 是为了解决什么问题而诞生的?)<sup>[2]<sup>
 3. 关键字 assign 与 weak, \__block 与 \__weak 的区别<sup>[2]<sup>
+4. `weak` 实现原理<sup>[3]<sup>
 
 ### 多线程与锁
 
@@ -32,9 +22,10 @@
 ### Runtime 运行时
 
 1. 如何使用runtime hook一个class的某个方法，又如何hook某个instance的方法？<sup>[1]<sup>
-2. + (void)load; 和 + (void)initialize; 有什么用处？<sup>[2]<sup>
+2. +load 与 initialize 方法有什么作用？<sup>[2]<sup>
 3. 为什么其他语言里叫函数调用, Objective-C 中是给对象发送消息 (谈下对 runtime 的理解)<sup>[2]<sup>
 4. 什么是 Method Swizzling?<sup>[2]<sup>
+5. 谈谈你对 Runtime 消息转发机制的理解<sup>[3]<sup>
 
 ### Foundation 与 UIKit 框架
 
@@ -52,14 +43,31 @@
 1. 如何自己高效实现NSUserDefault?<sup>[1]<sup>
 2. 穷举iOS下所有的本地持久化方案。<sup>[1]<sup>
 
+### App 生命周期
+
+1. main()之前的过程有哪些？<sup>[3]<sup>
+
 ### 其他
 
 1. NSString如何计算字符的个数？<sup>[1]<sup>
 2. 介绍下iOS设备获取唯一设备号的历史变迁。<sup>[1]<sup>
 
-## 数据结构与算法
+## 网络
 
-1. 什么是 Binary search tree, 它的时间复杂度是多少?<sup>[2]<sup>
+### HTTP
+
+1. 如何用HTTP实现长连接？<sup>[1]<sup>
+2. HTTP2.0针对同一个域名的多个请求，会建立多少个tcp连接？<sup>[1]<sup>
+3. 聊下HTTP post的body体使用form-urlencoded和multipart/form-data的区别。<sup>[1]<sup>
+4. http 的 POST 和 GET 有什么区别?<sup>[2]<sup>
+
+### TCP 与 UDP
+
+1. 解释下tcp的慢启动特性。<sup>[1]<sup>
+
+### 其他
+
+1. 项目中网络层如何做安全处理？<sup>[3]<sup>
 
 ## 数据库
 
@@ -73,8 +81,14 @@
 
 1. 函数式编程当中的 first-class function是什么意思呢？<sup>[1]<sup>
 2. 如何设计一个简单的图片内存缓存器?<sup>[2]<sup>
+3. 假如 `Controller` 太臃肿，如何优化？<sup>[3]<sup>
+
+## 数据结构与算法
+
+1. 什么是 Binary search tree, 它的时间复杂度是多少?<sup>[2]<sup>
 
 ## 参考资料
 
 1. [一份"有点难"的iOS面试题](https://zhuanlan.zhihu.com/p/22834934)
 2. [关于一些 iOS 面试问题的解答](https://draveness.me/guan-yu-xie-ios-wen-ti-de-jie-da/)
+3. [2018-iOS面试题](https://www.jianshu.com/p/7ba3d0eb4908)
