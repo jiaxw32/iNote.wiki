@@ -1,8 +1,36 @@
-## objc
+## iOS
+
+### ObjC
 
 * [类与对象](https://git.io/JLb12)
 * [KVO 原理](https://git.io/JLb1a)
-* [ObjC环境变量](https://git.io/JLhc1)
+* [ObjC 环境变量](https://git.io/JLhc1)
+* [+load 与 initialize](https://git.io/Jt4qC)
+* [Objective C 容器](https://git.io/Jt4qy)
+
+### 逆向与加固
+
+* [iOS 逆向与加固资源整理](https://github.com/jiaxw32/iNote/wiki/iOS-Reverse-Resources)
+* [daemon 守护进程](https://github.com/jiaxw32/iNote/wiki/daemon)
+* [Swift 逆向资料整理](https://git.io/JtvkZ)
+* [MonkeyDev 常见错误及解决方案](https://github.com/jiaxw32/iNote/wiki/MonkeyDev)
+* [Cydia Substrate MSHook 使用](https://git.io/JLb14)
+* [frida 远程连接](https://github.com/jiaxw32/iNote/wiki/frida-server)
+
+### 性能优化
+
+* [编译速度优化资料整理](https://git.io/JLb1r)
+* [App 瘦身](https://git.io/JLb1i)
+* [App 启动优化](https://git.io/JLb1P)
+* [内存优化](https://git.io/JLb11)
+
+## 其他
+
+* [IDFV 简介](https://git.io/Jt4qi)
+
+## 汇编
+
+* [汇编学习资料整理](https://git.io/Jt4qH)
 
 ## c++ 标准库
 
@@ -15,9 +43,9 @@
 * [Python datetime](https://github.com/jiaxw32/iNote/wiki/Python-datetime)
 * [Python bytes](https://github.com/jiaxw32/iNote/wiki/Python-bytes)
 
-## hook
+## Bash
 
-* [Cydia Substrate MSHook 使用](https://git.io/JLb14)
+* [Bash 常用命令清单](https://git.io/Jt4q4)
 
 ## lldb 调试
 
@@ -28,6 +56,10 @@
 
 * [iOS 游戏调研](https://git.io/JLb1R)
 
+## macOS
+
+* [Mac 装机软件](https://git.io/Jt4qX)
+
 ## 实用工具
 
 ### git
@@ -37,21 +69,6 @@
 ### Assetsc.car
 
 * [Assets.car 图片提取](https://git.io/JLb1g)
-
-## 资料整理
-
-### 性能优化
-
-* [编译速度优化资料整理](https://git.io/JLb1r)
-* [App 瘦身](https://git.io/JLb1i)
-* [App 启动优化](https://git.io/JLb1P)
-* [内存优化](https://git.io/JLb11)
-
-### iOS 逆向与加固
-
-* [iOS 逆向与加固资源整理](https://github.com/jiaxw32/iNote/wiki/iOS-Reverse-Resources)
-* [daemon 守护进程](https://github.com/jiaxw32/iNote/wiki/daemon)
-* [Swift逆向资料整理](https://git.io/JtvkZ)
 
 ## 算法与数据结构
 
