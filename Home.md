@@ -7,6 +7,7 @@
 * [ObjC 环境变量](https://git.io/JLhc1)
 * [+load 与 initialize](https://git.io/Jt4qC)
 * [Objective C 容器](https://git.io/Jt4qy)
+* [自动释放池实现原理](https://git.io/Jta17)
 
 ### 逆向与加固
 
