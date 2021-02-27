@@ -66,7 +66,7 @@ NSTimer *timer = [NSTimer timerWithTimeInterval:2.0 target:self selector:@select
 
 ## NSTimer 与 Runloop 关系
 
-![timer](https://raw.githubusercontent.com/jiaxw32/iNote/master/images/objc/timer.png)
+![timer](https://github.com/jiaxw32/iNote/blob/master/images/objc/timer.png?raw=true)
 
 ## NSTimer 弱引用 target
 
@@ -226,5 +226,5 @@ stackoverflow 关于 timer 弱引用 target 的[说明](https://stackoverflow.co
 ## 参考资料
 
 * [Apple·NSTimer](https://developer.apple.com/documentation/foundation/nstimer)
-* [YYKit/代理，YYWeakProxy]()
+* [YYKit/代理，YYWeakProxy](https://github.com/ibireme/YYKit/blob/master/YYKit/Utility/YYWeakProxy.h)
 * [Weak Reference to NSTimer Target To Prevent Retain Cycle](https://stackoverflow.com/questions/16821736/weak-reference-to-nstimer-target-to-prevent-retain-cycle)
