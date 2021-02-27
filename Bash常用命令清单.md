@@ -112,6 +112,37 @@ find . -type f -name "*.txt" -exec cat {} \;> all.txt
 find . -type f -mtime +30 -name "*.log" -exec cp {} old \;
 ```
 
+## date 命令
+
+示例1：
+
+```bash
+# 获取当前时间
+date=$(date '+%Y-%m-%d %H:%M:%S')
+```
+
+示例 2
+
+```bash
+date "+DATE: %Y-%m-%d%nTIME: %H:%M:%S"
+```
+
+输出结果如下：
+
+```text
+DATE: 1987-11-21
+TIME: 13:36:16
+```
+
+* %Y    is replaced by the year with century as a decimal number.
+* %m    is replaced by the month as a decimal number (01-12).
+* %d    is replaced by the day of the month as a decimal number (01-31).
+* %H    is replaced by the hour (24-hour clock) as a decimal number (00-23).
+* %M    is replaced by the minute as a decimal number (00-59).
+* %S    is replaced by the second as a decimal number (00-60).
+
+> An operand with a leading plus (`+`) sign signals a user-defined format string which specifies the format in which to display the date and time.  The format string may contain any of the conversion specifications described in the strftime(3) manual page. The format string for the default display is `+%+`.
+
 ## 参考资料
 
 * [Getting the parent of a directory in Bash](https://stackoverflow.com/questions/8426058/getting-the-parent-of-a-directory-in-bash)
