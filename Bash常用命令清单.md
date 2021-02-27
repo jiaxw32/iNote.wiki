@@ -41,7 +41,7 @@ ls -lSR | sort -k 5 -n
 ls -lh
 ```
 
-### 't' 参数
+### `t` 参数
 
 按文件修改时间排序，最新修改的优先显示
 
@@ -54,12 +54,12 @@ ls -ltr
 
 ## find 命令
 
-### -name 参数组合
+### `-name` 参数组合
 
 示例1：
 
 ```bash
-find . -type f  \( -name "*.h" -o -name "*.m" -o -name "*.mm"  \)
+find . -type f  \( -name "*.h" -o -name "*.m" -o -name "*.mm" \)
 ```
 
 示例2：
