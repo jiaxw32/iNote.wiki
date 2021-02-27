@@ -41,7 +41,7 @@ ls -lSR | sort -k 5 -n
 ls -lh
 ```
 
-## 't' 参数
+### 't' 参数
 
 按文件修改时间排序，最新修改的优先显示
 
@@ -52,7 +52,31 @@ ls -lt
 ls -ltr
 ```
 
-## `find` 与 `-exec` 组合使用示例
+## find 命令
+
+### -name 参数组合
+
+示例1：
+
+```bash
+find . -type f  \( -name "*.h" -o -name "*.m" -o -name "*.mm"  \)
+```
+
+示例2：
+
+```bash
+find /media/d/ -type f -size +50M ! \( -name "*deb" -o -name "*vmdk" \)
+```
+
+* ! expression : Negation of a primary; the unary NOT operator.
+
+* ( expression ): True if expression is true.
+
+* expression -o expression: Alternation of primaries; the OR operator. The second expression shall not be evaluated if the first expression is true.
+
+> Note that parenthesis, both opening and closing, are prefixed by a backslash (\) to prevent evaluation by the shell.
+
+### `find` 与 `-exec` 组合使用示例
 
 * 查找当前目录下的所有文件，并输出
 
@@ -92,3 +116,5 @@ find . -type f -mtime +30 -name "*.log" -exec cp {} old \;
 
 * [Getting the parent of a directory in Bash](https://stackoverflow.com/questions/8426058/getting-the-parent-of-a-directory-in-bash)
 * [Linux命令大全: find 命令](https://man.linuxde.net/find)
+* [How to combine 2 -name conditions in find?](https://unix.stackexchange.com/questions/50612/how-to-combine-2-name-conditions-in-find)
+* [pubs.opengroup.org find command](https://pubs.opengroup.org/onlinepubs/009695399/utilities/find.html)
