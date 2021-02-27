@@ -39,7 +39,13 @@ idobjc_initWeak(id *location, id newObj)
 
 ## `storeWeak` 实现
 
-### 模版参数
+`storeWeak` 函数使用了模版参数 `HaveOld`、`HaveNew`、`CrashIfDeallocating`
+
+* If HaveOld is true, the variable has an existing value that needs to be cleaned up. This value might be nil.
+* If HaveNew is true, there is a new value that needs to be assigned into the variable. This value might be nil.
+* If CrashIfDeallocating is true, the process is halted if newObj is deallocating or newObj's class does not support weak references. If CrashIfDeallocating is false, nil is stored instead.
+
+### HaveOld、HaveNew 与 CrashIfDeallocating
 
 ```cpp
 // Template parameters.
@@ -50,28 +56,25 @@ enum CrashIfDeallocating {
 };
 ```
 
-### storeWeak 方法
+### storeWeak 方法实现
+
+`storeWeak` 顾名思义，即将对象的的弱引用存储起来，实现代码如下：
 
 ```cpp
 // Update a weak variable.
-// If HaveOld is true, the variable has an existing value 
-//   that needs to be cleaned up. This value might be nil.
-// If HaveNew is true, there is a new value that needs to be 
-//   assigned into the variable. This value might be nil.
-// If CrashIfDeallocating is true, the process is halted if newObj is 
-//   deallocating or newObj's class does not support weak references. 
-//   If CrashIfDeallocating is false, nil is stored instead.
 
 template <HaveOld haveOld, HaveNew haveNew,
           CrashIfDeallocating crashIfDeallocating>
 static id 
 storeWeak(id *location, objc_object *newObj)
 {
-    assert(haveOld  ||  haveNew);
-    if (!haveNew) assert(newObj == nil);
+    assert(haveOld  ||  haveNew); //haveOld 或 haveNew 必须有一个为 true
+    if (!haveNew) assert(newObj == nil); //如果不需要引用新值，对象应该为 nil
 
     Class previouslyInitializedClass = nil;
     id oldObj;
+    
+    // SideTable 中存储了全局的 weak_table
     SideTable *oldTable;
     SideTable *newTable;
 
@@ -81,7 +84,7 @@ storeWeak(id *location, objc_object *newObj)
  retry:
     if (haveOld) { // 如果weak ptr之前弱引用过一个obj，则将这个obj所对应的SideTable取出，赋值给oldTable
         oldObj = *location;
-        oldTable = &SideTables()[oldObj];
+        oldTable = &SideTables()[oldObj]; // SideTables() 返回 StripedMap，根据对象 id 可以索引到相应的 SideTable
     } else {
         oldTable = nil; // 如果weak ptr之前没有弱引用过一个obj，则oldTable = nil
     }
@@ -157,7 +160,7 @@ storeWeak(id *location, objc_object *newObj)
 }
 ```
 
-`storeWeak` 涉及一个关键对象 `SideTable` 和两个方法 `weak_unregister_no_lock`、`weak_register_no_lock`。
+`storeWeak` 方法中涉及一个关键对象 `SideTable` 和两个方法 `weak_unregister_no_lock`、`weak_register_no_lock`。
 
 ### StripedMap
 
