@@ -1,6 +1,8 @@
 ## 技术原理
 
 * [如何实现 iOS App 的冷启动优化](https://mp.weixin.qq.com/s/CIkpPlTrpMEV9lRTwcABrA)
+* [Slow App Startup Times](https://useyourloaf.com/blog/slow-app-startup-times/)
+* [优化 App 的启动时间](http://yulingtianxia.com/blog/2016/10/30/Optimizing-App-Startup-Time/#Rebase-Binding)
 
 ## 业界实践
 
