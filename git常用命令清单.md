@@ -96,6 +96,32 @@ git log --author=jiaxw --since=2020-04-01 --reverse > ~/log.txt
 
 ```
 
+## 代码储存(stash)
+
+当您想记录工作目录和索引的当前状态，但又想回到一个干净的工作目录时，请使用 `git stash`。该命令会将你的本地修改保存起来，并将工作目录恢复到与 `HEAD` 提交一致的状态。
+
+> Use git stash when you want to record the current state of the working directory and the index, but want to go back to a clean working directory. The command saves your local modifications away and reverts the working directory to match the HEAD commit.
+
+```bash
+# 存储当前目录状态
+git stash
+# 查看存储列表
+git stash list
+# 从暂存列表中删除一个单一的暂存状态，并将其应用到当前工作树状态之上。
+git stash pop
+# 查看 git stash 帮助文档
+git stash --help
+```
+
+## 代码合并
+
+使用 `rebase` 来合并，提交纪录不会显示自动生成的 `commit merge`，分支更简洁。执行 `git pull --rebase` 时，本地目录不能存在修改状态的文件。
+
+```bash
+# 通过 `rebase` 而不是 `merge` 来合并更改。
+git pull --rebase
+```
+
 ## 提交回退
 
 * 本地回退
@@ -146,3 +172,4 @@ git shortlog -sn --no-merges
 * [常用 Git 命令清单](http://www.ruanyifeng.com/blog/2015/12/git-cheat-sheet.html)
 * [Learn git in Y minutes](https://learnxinyminutes.com/docs/git/)
 * [廖雪峰 git 教程](https://www.liaoxuefeng.com/wiki/896043488029600)
+* [git pull --rebase的正确使用](https://juejin.cn/post/6844903895160881166)
