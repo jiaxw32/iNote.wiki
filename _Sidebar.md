@@ -20,8 +20,8 @@
 
 ### 资源整理
 
-[App 启动优化](https://git.io/JLb1P)
-[编译速度优化资料整理](https://git.io/JLb1r)
+* [App 启动优化](https://git.io/JLb1P)
+* [编译速度优化资料整理](https://git.io/JLb1r)
 
 
 
