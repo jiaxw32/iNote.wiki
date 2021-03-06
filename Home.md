@@ -9,6 +9,7 @@
 * [Objective C 容器](https://git.io/Jt4qy)
 * [自动释放池实现原理](https://git.io/Jta17)
 * [关联对象使用及实现原理](https://git.io/Jta1A)
+* [NSTimer 使用](https://github.com/jiaxw32/iNote/wiki/iOS-Timer)
 
 ### 逆向与加固
 
