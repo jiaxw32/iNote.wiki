@@ -226,5 +226,5 @@ stackoverflow 关于 timer 弱引用 target 的[说明](https://stackoverflow.co
 ## 参考资料
 
 * [Apple·NSTimer](https://developer.apple.com/documentation/foundation/nstimer)
-* [YYKit/代理，YYWeakProxy](https://github.com/ibireme/YYKit/blob/master/YYKit/Utility/YYWeakProxy.h)
+* [YYKit/YYWeakProxy](https://github.com/ibireme/YYKit/blob/master/YYKit/Utility/YYWeakProxy.h)
 * [Weak Reference to NSTimer Target To Prevent Retain Cycle](https://stackoverflow.com/questions/16821736/weak-reference-to-nstimer-target-to-prevent-retain-cycle)
