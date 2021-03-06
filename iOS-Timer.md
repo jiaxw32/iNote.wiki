@@ -6,6 +6,8 @@ A timer that fires after a certain time interval has elapsed, sending a specifie
 
 **A timer is not a real-time mechanism**. If a timer’s firing time occurs during a long run loop callout or while the run loop is in a mode that isn't monitoring the timer, the timer doesn't fire until the next time the run loop checks the timer. Therefore, the actual time at which a timer fires can be significantly later. 
 
+> 一个 NSTimer 注册到 RunLoop 后，RunLoop 会为其重复的时间点注册好事件。RunLoop为了节省资源，并不会在非常准确的时间点回调这个Timer。Timer 有个属性叫做 Tolerance (宽容度)，标示了当时间点到后，容许有多少最大误差。如果某个时间点被错过了，例如执行了一个很长的任务，则那个时间点的回调也会跳过去，不会延后执行。就比如等公交，如果 10:10 时我忙着玩手机错过了那个点的公交，那我只能等 10:20 这一趟了。(摘自 ibireme 《深入理解RunLoop》一文)
+
 **NSTimer is toll-free bridged with its Core Foundation counterpart, CFRunLoopTimerRef.**
 
 ## NSTimer 接口
