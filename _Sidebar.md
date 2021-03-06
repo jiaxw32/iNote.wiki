@@ -22,18 +22,12 @@
 
 * [App 启动优化](https://git.io/JLb1P)
 * [编译速度优化资料整理](https://git.io/JLb1r)
+* [汇编学习资料整理](https://git.io/Jt4qH)
 
+### 其他
 
-
-### Python
-
+* [常用 git 命令清单](https://git.io/JLb1z)
+* [Bash 常用命令清单](https://git.io/Jt4q4)
 * [Python datetime](https://github.com/jiaxw32/iNote/wiki/Python-datetime)
 * [Python bytes](https://github.com/jiaxw32/iNote/wiki/Python-bytes)
 
-### Bash
-
-* [Bash 常用命令清单](https://git.io/Jt4q4)
-
-### git
-
-* [常用 git 命令清单](https://git.io/JLb1z)
