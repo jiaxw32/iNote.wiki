@@ -23,6 +23,7 @@
 * [App 启动优化](https://git.io/JLb1P)
 * [编译速度优化资料整理](https://git.io/JLb1r)
 * [汇编学习资料整理](https://git.io/Jt4qH)
+* [LLVM 学习资料整理](https://git.io/Jm7Eq)
 
 ### 其他
 
