@@ -2,9 +2,9 @@
 ## 博客及视频资料
 
 * [编译器 - ObjC 中国](https://objccn.io/issue-6-2/)
-* [深入剖析 iOS 编译 Clang LLVM by 戴铭](https://github.com/ming1016/study/wiki/%E6%B7%B1%E5%85%A5%E5%89%96%E6%9E%90-iOS-%E7%BC%96%E8%AF%91-Clang---LLVM)
-* [LLVM框架/LLVM编译流程/Clang前端/LLVM IR/LLVM应用与实践 by 李明杰](https://ke.qq.com/course/322016)
-* [The Architecture of Open Source Applications by Chris Lattner](http://www.aosabook.org/en/llvm.html)
+* [深入剖析 iOS 编译 Clang LLVM - 戴铭](https://github.com/ming1016/study/wiki/%E6%B7%B1%E5%85%A5%E5%89%96%E6%9E%90-iOS-%E7%BC%96%E8%AF%91-Clang---LLVM)
+* [LLVM框架/LLVM编译流程/Clang前端/LLVM IR/LLVM应用与实践 - 李明杰](https://ke.qq.com/course/322016)
+* [The Architecture of Open Source Applications - Chris Lattner](http://www.aosabook.org/en/llvm.html)
 
 ## 官方文档
 
