@@ -70,6 +70,29 @@ NSTimer *timer = [NSTimer timerWithTimeInterval:2.0 target:self selector:@select
 
 ![timer](https://github.com/jiaxw32/iNote/blob/master/images/objc/timer.png?raw=true)
 
+获取 `Timer` 上下文信息
+
+```objectivec
+typedef struct {
+  long _unknown; // This is always 1
+  id target;
+  SEL selector;
+  NSDictionary *userInfo;
+} _NSCFTimerInfoStruct;
+
+- (void)tick:(NSTimer *)timer{
+    CFRunLoopTimerContext context;
+    CFRunLoopTimerGetContext((CFRunLoopTimerRef)timer, &context);
+
+    if (context.info && context.retain) {
+        _NSCFTimerInfoStruct infoStruct = *(_NSCFTimerInfoStruct *)(context.info);
+        NSLog(@"target: %@, selector: %@, user info: %@", infoStruct.target, NSStringFromSelector(infoStruct.selector), infoStruct.userInfo);
+    }
+}
+```
+
+> 上述代码参考自 [FBRetainCycleDetector](https://github.com/facebook/FBRetainCycleDetector)
+
 ## NSTimer 弱引用 target
 
 示例代码如下，`NSTimer` 弱引用 `MyView`，但 timer 仍然会强持有 `MyView` 实例，导致 `MyView` 无法销毁。
