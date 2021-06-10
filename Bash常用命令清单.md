@@ -143,9 +143,26 @@ TIME: 13:36:16
 
 > An operand with a leading plus (`+`) sign signals a user-defined format string which specifies the format in which to display the date and time.  The format string may contain any of the conversion specifications described in the strftime(3) manual page. The format string for the default display is `+%+`.
 
+## 获取指定命令路径
+
+```bash
+➜ type -a ls
+ls is an alias for ls -G
+ls is /bin/ls
+
+➜ type -a which
+which is a shell builtin
+which is /usr/bin/which
+```
+
+> This will show whether the command is a builtin, a function, an alias or an external executable. If the latter, it will show each place it appears in your PATH.
+
+
+
 ## 参考资料
 
 * [Getting the parent of a directory in Bash](https://stackoverflow.com/questions/8426058/getting-the-parent-of-a-directory-in-bash)
 * [Linux命令大全: find 命令](https://man.linuxde.net/find)
 * [How to combine 2 -name conditions in find?](https://unix.stackexchange.com/questions/50612/how-to-combine-2-name-conditions-in-find)
 * [pubs.opengroup.org find command](https://pubs.opengroup.org/onlinepubs/009695399/utilities/find.html)
+* [Shell - How to find directory of some command?](https://stackoverflow.com/questions/2869100/shell-how-to-find-directory-of-some-command)
