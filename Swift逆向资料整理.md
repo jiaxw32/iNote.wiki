@@ -16,6 +16,7 @@
 
 * [FridaSwiftDump](https://github.com/neil-wu/FridaSwiftDump/)
 * [SwiftDump](https://github.com/neil-wu/SwiftDump)
+* [dsdump](https://github.com/DerekSelander/dsdump): An improved nm + objc/swift class-dump 
 
 ## 其他
 
