@@ -33,6 +33,14 @@
 
   Facebook 开源的 OC 版 WebSocket 客户端库。
 
+* [Socket.IO-Client-Swift](https://github.com/socketio/socket.io-client-swift)
+
+  Socket.IO-client for iOS/OS X.
+
+* [react-native WebSocket](https://github.com/facebook/react-native/tree/main/Libraries/WebSocket)
+
+  React Native 源码中基于 SocketRocket 封装的 WebSocket。
+
 ## WebSocket 服务器
 
 * [websocketd](http://websocketd.com/)
