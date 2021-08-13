@@ -41,6 +41,10 @@
 
   React Native 源码中基于 SocketRocket 封装的 WebSocket。
 
+* [Jetfire](https://github.com/acmacalister/jetfire)
+
+  Jetfire is a conforming WebSocket (RFC 6455) client library in Objective-C for iOS and OSX. Jetfire also has a Swift counter part: [Starscream](https://github.com/daltoniam/Starscream)
+
 ## WebSocket 服务器
 
 * [websocketd](http://websocketd.com/)
