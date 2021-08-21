@@ -54,3 +54,7 @@
 * [vapor](https://github.com/vapor/vapor/)
 
   Vapor is a web framework for Swift. It provides a beautifully expressive and easy to use foundation for your next website, API, or cloud project.
+
+* [websockets](https://github.com/aaugustin/websockets)
+
+  websockets is a library for building WebSocket servers and clients in Python.
