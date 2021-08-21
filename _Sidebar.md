@@ -24,6 +24,7 @@
 * [编译速度优化资料整理](https://git.io/JLb1r)
 * [汇编学习资料整理](https://git.io/Jt4qH)
 * [LLVM 学习资料整理](https://git.io/Jm7Eq)
+* [WebSocket](https://git.io/JEeZl)
 
 ### 其他
 
