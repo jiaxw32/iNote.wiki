@@ -23,6 +23,8 @@
 
   简书上霜神一篇 WebSocket 学习心得，介绍了 WebSocket 使用场景，WebSocket 诞生，WebSocket 协议原理，WebSocket 与 Socket 区别，以及 iOS 端 WebSocket 的实现。
 
+* [WebSocket 与 Socket 的区别](https://juejin.cn/post/6844903805797007374)
+
 ## WebSocket 客户端
 
 * [Starscream](https://github.com/daltoniam/Starscream)
@@ -53,8 +55,8 @@
 
 * [vapor](https://github.com/vapor/vapor/)
 
-  Vapor is a web framework for Swift. It provides a beautifully expressive and easy to use foundation for your next website, API, or cloud project.
+  Vapor is a web framework for `Swift`. It provides a beautifully expressive and easy to use foundation for your next website, API, or cloud project.
 
 * [websockets](https://github.com/aaugustin/websockets)
 
-  websockets is a library for building WebSocket servers and clients in Python.
+  websockets is a library for building WebSocket servers and clients in `Python`.
