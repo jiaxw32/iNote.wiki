@@ -7,6 +7,8 @@
 
 * [WebSocket 白皮书](https://datatracker.ietf.org/doc/html/rfc6455)
 
+* [RFC-6455 WebSocket 协议翻译](https://chenjianlong.gitbooks.io/rfc-6455-websocket-protocol-in-chinese/content/index.html)
+
 * [WebSocket 教程](https://www.ruanyifeng.com/blog/2017/05/websocket.html)
 
   阮一峰老师关于 WebSocket 的教程，主要内容：为什么需要 WebSocket、WebSocket 简介、客户端示例及 API、服务器端的实现。
@@ -60,3 +62,12 @@
 * [websockets](https://github.com/aaugustin/websockets)
 
   websockets is a library for building WebSocket servers and clients in `Python`.
+
+## 源码解析
+
+* [SRWebSocket源码浅析](https://www.jianshu.com/p/cdb7a886789a)
+* [SRWebSocketTip](https://github.com/tuyaohui/SRWebSocketTip/tree/master)
+
+## 其他
+
+* [客户端漏洞之WebSocket专题](https://www.anquanke.com/post/id/246092)
