@@ -22,3 +22,8 @@
   * `10,$d` - 从第 10 行到文件末尾
   
 * 输入 `%d` 并按回车键，删除所有行
+
+
+## 参考
+
+* [How to Delete Lines in Vim](https://linuxize.com/post/vim-delete-line/)
