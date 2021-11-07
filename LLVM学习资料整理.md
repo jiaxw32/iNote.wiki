@@ -22,7 +22,11 @@
 
 ## IR
 
-* [LLVM IR入门指南](https://github.com/Evian-Zhang/llvm-ir-tutorial)
+文档链接 | 简要说明
+-----|----
+[LLVM IR入门指南](https://github.com/Evian-Zhang/llvm-ir-tutorial) | 
+[Mapping High Level Constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html) | A guide that explains how high level programming language constructs are mapped to the LLVM intermediate language.
+[2019 EuroLLVM Developers’ Meeting: LLVM IR Tutorial](https://www.youtube.com/watch?v=m8G_S5LwlTo) | LLVM IR Tutorial - Phis, GEPs and other things, oh my! - Vince Bridgers (Intel Corporation), Felipe de 
 
 ## Pass
 
@@ -32,6 +36,7 @@
 [Writing an LLVM New PM Pass](https://llvm.org/docs/WritingAnLLVMNewPMPass.html) | LLVM 官方文档
 [Using the New Pass Manager](https://llvm.org/docs/NewPassManager.html) | LLVM 官方文档
 [Writing an LLVM Pass using the (kind of) new PassManager](https://github.com/alexjung/Writing-an-LLVM-Pass-using-the-new-PassManager) |
+[llvm-tutor](https://github.com/banach-space/llvm-tutor) | A collection of out-of-tree LLVM passes for teaching and learning, Example LLVM passes - based on LLVM 13
 [mac上使用Xcode编写LLVM的简单pass](https://juejin.cn/post/6932005930603118605) | 介绍了如何使用 `Xcode` 编写及测试 `pass`
 [在Xcode中使用自定义LLVM Pass](https://juejin.cn/post/7006213698272362510) | 基于 `LLVM 13` 实现，详细介绍了 `Legacy pass` 和 `New pass` 实现及测试，值得参考。
 [LLVM - Pass 实现 C函数 插桩](https://juejin.cn/post/6844903960818499598) |
