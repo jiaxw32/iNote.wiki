@@ -8,6 +8,7 @@
 * [The Architecture of Open Source Applications - Chris Lattner](http://www.aosabook.org/en/llvm.html)
 * [编译自己的LLVM和Clang](https://juejin.cn/post/7000886413168214052)
 * [如何让 Xcode 使用自定义 Clang 及其插件](https://juejin.cn/post/6888792591702654990)
+* [HOW TO LEARN COMPILERS: LLVM EDITION](https://lowlevelbits.org/how-to-learn-compilers-llvm-edition/)
 
 ## 官方文档
 
