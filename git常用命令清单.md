@@ -42,6 +42,15 @@ git config user.name "jiaxw32"
 git config user.email "jiaxw32@gmail.com"
 ```
 
+## 克隆
+
+* 基于特定 `tag` 克隆
+
+```shell
+# swift-5.5.1-RELEASE 为 tag 名
+git clone -b swift-5.5.1-RELEASE git@github.com:apple/llvm-project.git
+```
+
 ## 分支管理
 
 * 查看本地分支
