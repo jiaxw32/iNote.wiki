@@ -23,20 +23,27 @@
 [@objc and dynamic](https://swiftunboxed.com/interop/objc-dynamic/) | @objc 与 dynamic 语法分析 | 2017-12-05 | en
 [Increasing Performance by Reducing Dynamic Dispatch](https://developer.apple.com/swift/blog/?id=27) | 介绍如何使用 finial、private 关键字，以及控制访问级别，减少函数动态调用，以提升性能的一篇博文 | 2015-04-09 | en
 
-## 基础语法
+## 基础语法及实现原理
 
 工具 | 简要说明 | 发布时间 | 语言
 -----|----|----|----
 [How Do I Declare a Closure in Swift?](https://fuckingclosuresyntax.com/) | swift 闭包语法 |
 [一文看破Swift枚举本质](https://mp.weixin.qq.com/s/Gx7L_Ev0DV19mLYMnH-R1Q) | 搜狐技术团队分析 Swift 枚举实现原理的一篇文章 | 2020-08-06 | zh
 
+## Swift 类型元数据
+
+工具 | 简要说明 | 发布时间 | 语言
+-----|----|----|----
+[Swift 5 Type Metadata 详解](https://juejin.cn/post/6844903783449755655) | swift 类型元数据演变及解析 | 2019-02-26 | zh
+[The Swift Runtime: Class Metadata](https://belkadan.com/blog/2020/09/Swift-Runtime-Class-Metadata/) |  Swift 类的元数据结构详解 | 2020-09-29 | en
+[Swift metadata](https://knight.sc/reverse%20engineering/2019/07/17/swift-metadata.html) | 从 macho 角度解析 swift 元数据 | 2019-07-17 | en
+[Swift ABI Type Metadata](https://github.com/apple/swift/blob/main/docs/ABI/TypeMetadata.rst) | swift Type Metadata 官方文档 | | en
 
 ## 编译技术
 
 工具 | 简要说明
 -----|----
 [Swift Intermediate Language (SIL)](https://github.com/apple/swift/blob/main/docs/SIL.rst)| Swift 中间语言 SIL 官方文档
-
 
 ## 其他
 
