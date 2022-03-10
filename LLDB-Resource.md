@@ -6,11 +6,12 @@
 * [iOS LLDB中反反调试分析与实现](https://bbs.pediy.com/thread-253846.htm)
 * [LLDB commands map](https://www.dropbox.com/s/9sv67e7f2repbpb/lldb-commands-map.png)
 
-## LLDB 脚本
+## LLDB 脚本开发
 
 * [INTRODUCTION TO LLDB PYTHON SCRIPTING](http://www.fabianguerra.com/ios/introduction-to-lldb-python-scripting/)
 * [编写 LLDB 调试器脚本](https://mp.weixin.qq.com/s/DBfk_KOvsEK9JjAKP9Fcsw)
 * [LLDB Python 参考手册](https://lldb.llvm.org/use/python-reference.html)
+* [LLDB step-scripted](https://knight.sc/debugging/2019/05/24/lldb-step-scripted.html)
 
 ## LLDB 脚本开源项目
 
