@@ -1,5 +1,3 @@
-# Swift 入门学习笔记
-
 ## 字符串(String)
 
 * 字符串中截取子串
@@ -190,3 +188,88 @@ var myFunc: (Int, Int) -> Int
 myFunc = calculate()
 print(myFunc(2, 5))
 ```
+
+## 协议
+
+### 协议声明
+
+```swift
+protocol Mailable {
+	var width: Double { get, set }
+	var height: Double { get, set }
+}
+```
+
+> { get set } should not have a comma inside.
+
+***
+
+```swift
+protocol Strokeable {
+	fluffiness: Int { get }
+}
+```
+
+> fluffiness should be declared using var.
+
+***
+
+```swift
+protocol Buildable {
+	var numberOfBricks: Int { set }
+	var materials: [String] { set }
+}
+```
+
+> It's not possible to create set-only properties in Swift. Protocols can mark properties as read-only or read-write.
+
+***
+
+```swift
+protocol HasPages {
+	var pageCount: Int
+}
+protocol HasTableOfContents {
+	var titles: [String]
+}
+protocol Book: HasPages, HasTableOfContents {
+	var author: String
+}
+```
+
+> Correct! All three properties here must have { get } or { get set } after them.
+
+### 协议继承
+
+```swift
+protocol Buyable {
+	var cost: Int
+}
+protocol Sellable {
+	func findBuyers() -> [String]
+}
+protocol FineArt: Buyable, Sellable { }
+```
+
+> that's not correct. The cost property must have { get } or { get set } after it.
+
+### 扩展属性
+
+**Swift doesn’t let you add stored properties in extensions, so you must use computed properties instead**. For example, we could add a new isEven computed property to integers that returns true if it holds an even number:
+
+```swift
+extension Int {
+    var isEven: Bool {
+        return self % 2 == 0
+    }
+}
+```
+
+### 协议总结
+
+1. Protocols describe what methods and properties a conforming type must have, but don’t provide the implementations of those methods.
+2. You can build protocols on top of other protocols, similar to classes.
+3. Extensions let you add methods and computed properties to specific types such as Int.
+4. Protocol extensions let you add methods and computed properties to protocols.
+5. Protocol-oriented programming is the practice of designing your app architecture as a series of protocols, then using protocol extensions to provide default method implementations.
+
