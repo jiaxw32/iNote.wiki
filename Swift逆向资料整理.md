@@ -12,11 +12,13 @@
 * [初探Swift Runtime：使用Frida实现针对Alamofire的抓包工具——看雪论坛](https://bbs.pediy.com/thread-260732.htm)
 * [how to get Swift.String value when hooking swift function](https://github.com/frida/frida/issues/1089)
 
-## 逆向工具
+## tools
 
 * [FridaSwiftDump](https://github.com/neil-wu/FridaSwiftDump/)
 * [SwiftDump](https://github.com/neil-wu/SwiftDump)
 * [dsdump](https://github.com/DerekSelander/dsdump): An improved nm + objc/swift class-dump 
+* [A class-dump in 2019](https://youtu.be/KCxXPhu3S7o)
+* [Building a class-dump in 2019 2020](https://derekselander.github.io/dsdump/)
 
 ## 其他
 
