@@ -14,6 +14,9 @@
 ### 内存布局与虚函数
 
 * [What does C++ Object Layout Look Like?](https://github.com/jiaxw32/iNote/wiki/What-does-cxx-Object-Layout-Look-Like)
+* [C++ vtables - Part 1 - Basics](https://github.com/jiaxw32/iNote/wiki/cpp-vtables-Part1-Basics)
+* [C++ vtables - Part 2 - Multiple Inheritance](https://github.com/jiaxw32/iNote/wiki/cpp-vtables-Part2-Multiple-Inheritance)
+* [C++ vtables - Part 3 - Virtual Inheritance](https://github.com/jiaxw32/iNote/wiki/cpp-vtables-Part3-Virtual-Inheritance)
 
 ### 设计模式
 
