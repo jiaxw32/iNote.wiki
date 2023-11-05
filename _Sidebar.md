@@ -54,4 +54,6 @@
 
 * [常用 git 命令清单](https://git.io/JLb1z)
 * [Bash 常用命令清单](https://git.io/Jt4q4)
+* [Usbmux](https://github.com/jiaxw32/iNote/wiki/Usbmux)
+* [Understanding usbmux and the iOS lockdown service](https://github.com/jiaxw32/iNote/wiki/Understanding-usbmux-and-the-iOS-lockd)
 
