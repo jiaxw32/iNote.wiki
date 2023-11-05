@@ -37,7 +37,7 @@
 
 ## C++
 
-### C++ 标准库
+### 标准库
 
 * [vector](https://github.com/jiaxw32/iNote/wiki/cpp_std_vector)
 * [stack](https://github.com/jiaxw32/iNote/wiki/cpp_std_stack)
@@ -45,9 +45,9 @@
 
 ### 设计模式
 
-* [C++ 单例](https://github.com/jiaxw32/iNote/wiki/C--%E5%8D%95%E4%BE%8B)
+* [C++ 单例](https://github.com/jiaxw32/iNote/wiki/cpp-singleton-design-pattern)
 
-### C++ 内存布局与虚函数
+### 内存布局与虚函数
 
 * [What does C++ Object Layout Look Like?](https://github.com/jiaxw32/iNote/wiki/What-does-cxx-Object-Layout-Look-Like)
 
