@@ -27,7 +27,7 @@
 * [App 启动优化](https://git.io/JLb1P)
 * [内存优化](https://git.io/JLb11)
 
-## 其他
+### 其他
 
 * [IDFV 简介](https://git.io/Jt4qi)
 
@@ -35,11 +35,21 @@
 
 * [汇编学习资料整理](https://git.io/Jt4qH)
 
-## c++ 标准库
+## C++
+
+### C++ 标准库
 
 * [vector](https://github.com/jiaxw32/iNote/wiki/cpp_std_vector)
 * [stack](https://github.com/jiaxw32/iNote/wiki/cpp_std_stack)
 * [queue](https://github.com/jiaxw32/iNote/wiki/cpp_std_queue)
+
+### 设计模式
+
+* [C++ 单例](https://github.com/jiaxw32/iNote/wiki/C--%E5%8D%95%E4%BE%8B)
+
+### C++ 内存布局与虚函数
+
+* [What does C++ Object Layout Look Like?](https://github.com/jiaxw32/iNote/wiki/What-does-cxx-Object-Layout-Look-Like)
 
 ## Python
 
